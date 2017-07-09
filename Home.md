@@ -1,22 +1,45 @@
-Welcome to the fintech wiki!
+# Welcome to the FinTech wiki!
 
-`<Resource type="javax.sql.DataSource"
-name="jdbc/mifosplatform-tenants"
-factory="org.apache.tomcat.jdbc.pool.DataSourceFactory"
-driverClassName="org.drizzle.jdbc.DrizzleDriver"
-url="jdbc:mysql:thin://localhost:3306/mifosplatform_tenants"
-username="root"
-password="password"
-initialSize="3"
-maxActive="10"
-maxIdle="6"
-minIdle="3"
-validationQuery="SELECT 1"
-testOnBorrow="true"
-testOnReturn="true"
-testWhileIdle="true"
-timeBetweenEvictionRunsMillis="30000"
-minEvictableIdleTimeMillis="60000"
-logAbandoned="true"
-suspectTimeout="60"
-/>`
+## Apache Fineract Installation for Development
+
+### Apache Tomcat Configuration
+
+>`:/>cd ~`
+
+>`:/>wget http://www-eu.apache.org/dist/tomcat/tomcat-8/v8.5.16/bin/apache-tomcat-8.5.16.tar.gz`
+
+>`:/>tar -zxvf apache-tomcat-8.5.16.tar.gz`
+
+>`:/>cd apache-tomcat-8.5.16`
+
+>`:/>nano conf/server.xml`
+
+>`<GlobalNamingResources>`
+
+>`<Resource type="javax.sql.DataSource" name="jdbc/mifosplatform-tenants" factory="org.apache.tomcat.jdbc.pool.DataSourceFactory" driverClassName="org.drizzle.jdbc.DrizzleDriver" url="jdbc:mysql:thin://localhost:3306/mifosplatform_tenants" username="root" password="password" initialSize="3" maxActive="10" maxIdle="6" minIdle="3" validationQuery="SELECT 1" testOnBorrow="true" testOnReturn="true" testWhileIdle="true" timeBetweenEvictionRunsMillis="30000" minEvictableIdleTimeMillis="60000" logAbandoned="true" suspectTimeout="60" />`
+
+>`</GlobalNamingResources>`
+
+>`:/>wget -O lib/drizzle-jdbc-1.4.jar http://central.maven.org/maven2/org/drizzle/jdbc/drizzle-jdbc/1.4/drizzle-jdbc-1.4.jar`
+
+* Compile Apache Fineract
+
+>`:/>cd ~`
+
+>`:/>git clone https://github.com/apache/fineract.git`
+
+>`:/>cd ~/fineract`
+
+* Disable Https (Remove requires-channel="https")
+
+>`:/>nano fineract-provider/src/main/resources/META-INF/spring/securityContext.xml`
+
+* Packaging war file
+
+>`:/>./gradlew war`
+
+>`:/>cp ~/fineract/build/libs/fineract-provider.war ~/apache-tomcat-8.5.16/webapps`
+
+* Start Tomcat
+
+>`:/>~/apache-tomcat-8.5.16/bin/startup.sh`
