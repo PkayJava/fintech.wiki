@@ -1,0 +1,22 @@
+Welcome to the fintech wiki!
+
+`<Resource type="javax.sql.DataSource"
+name="jdbc/mifosplatform-tenants"
+factory="org.apache.tomcat.jdbc.pool.DataSourceFactory"
+driverClassName="org.drizzle.jdbc.DrizzleDriver"
+url="jdbc:mysql:thin://localhost:3306/mifosplatform_tenants"
+username="root"
+password="password"
+initialSize="3"
+maxActive="10"
+maxIdle="6"
+minIdle="3"
+validationQuery="SELECT 1"
+testOnBorrow="true"
+testOnReturn="true"
+testWhileIdle="true"
+timeBetweenEvictionRunsMillis="30000"
+minEvictableIdleTimeMillis="60000"
+logAbandoned="true"
+suspectTimeout="60"
+/>`
