@@ -2,6 +2,18 @@
 
 ## Apache Fineract Installation for Development
 
+### MySQL Configuration
+
+>`:/>nano /etc/mysql/mysql.conf.d/mysqld.cnf`
+
+>`[mysqld]`
+
+>`sql_mode = ''`
+
+### MySQL Create Default Tenants DB
+
+>`mysql>create database mifostenant_default;`
+
 ### Apache Tomcat Configuration
 
 >`:/>cd ~`
@@ -33,6 +45,12 @@
 * Disable Https (Remove requires-channel="https")
 
 >`:/>nano fineract-provider/src/main/resources/META-INF/spring/securityContext.xml`
+
+* Update Tenants (default)
+
+>`:/>nano fineract-provider/src/main/resources/sql/migrations/list_db/V1__mifos-platform-shared-tenants.sql`
+
+> update tenants set schema_name = 'mifostenant_default', schema_username = 'root', schema_password = 'password' where identifier = 'default';
 
 * Packaging war file
 
