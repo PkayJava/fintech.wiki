@@ -72,6 +72,8 @@
 
 >`:/>cd community-app`
 
+>`:/>nano Gruntfile.js (change localhost to 0.0.0.0)`
+
 >`:/>sudo npm install -g bower`
 
 >`:/>sudo npm install -g grunt-cli`
@@ -81,3 +83,7 @@
 >`:/>npm install`
 
 >`:/>grunt serve`
+
+# Should Be Good GO
+
+### http://community-app:9000?baseApiUrl=http://fineract:8080&tenantIdentifier=default
