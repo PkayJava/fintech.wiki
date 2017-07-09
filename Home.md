@@ -61,3 +61,23 @@
 * Start Tomcat
 
 >`:/>~/apache-tomcat-8.5.16/bin/startup.sh`
+
+* Compile Community App
+
+>`:/>sudo apt-get install nodejs-legacy`
+
+>`:/>cd ~`
+
+>`:/>git clone https://github.com/openMF/community-app.git`
+
+>`:/>cd community-app`
+
+>`:/>sudo npm install -g bower`
+
+>`:/>sudo npm install -g grunt-cli`
+
+>`:/>bower install`
+
+>`:/>npm install`
+
+>`:/>grunt serve`
