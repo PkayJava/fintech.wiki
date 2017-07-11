@@ -54,6 +54,14 @@
 
 * Packaging war file
 
+>`:/>nano fineract-provider/build.gradle`
+
+>`project.ext.mysqlUser='root'`
+
+>`project.ext.mysqlPassword='password'`
+
+>`mifostenant-default to mifostenant_default`
+
 >`:/>./gradlew war`
 
 >`:/>cp ~/fineract/build/libs/fineract-provider.war ~/apache-tomcat-8.5.16/webapps`
