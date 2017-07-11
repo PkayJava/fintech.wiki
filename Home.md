@@ -52,7 +52,7 @@
 
 > update tenants set schema_name = 'mifostenant_default', schema_username = 'root', schema_password = 'password' where identifier = 'default';
 
-* Packaging war file
+* MySQL User
 
 >`:/>nano fineract-provider/build.gradle`
 
@@ -61,6 +61,8 @@
 >`project.ext.mysqlPassword='password'`
 
 >`mifostenant-default to mifostenant_default`
+
+* Packaging war file
 
 >`:/>./gradlew war`
 
