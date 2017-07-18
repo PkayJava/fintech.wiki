@@ -82,6 +82,8 @@
 
 >`:/>cd community-app`
 
+>`:/>nano app/scripts/initialTasks.js (change https to http)
+
 >`:/>nano Gruntfile.js (change localhost to 0.0.0.0)`
 
 >`:/>sudo npm install -g bower`
