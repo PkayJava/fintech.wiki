@@ -14,6 +14,8 @@
 
 >`mysql>create database mifostenant_default;`
 
+>`mysql>create database mifosplatform_tenants;`
+
 ### Apache Tomcat Configuration
 
 >`:/>cd ~`
