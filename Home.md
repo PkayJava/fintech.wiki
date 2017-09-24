@@ -52,6 +52,8 @@
 
 >`:/>nano fineract-provider/src/main/resources/sql/migrations/list_db/V1__mifos-platform-shared-tenants.sql`
 
+* Add to the last line
+
 > update tenants set schema_name = 'mifostenant_default', schema_username = 'root', schema_password = 'password' where identifier = 'default';
 
 * MySQL User
