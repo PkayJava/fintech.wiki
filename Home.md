@@ -54,7 +54,7 @@
 
 * Add to the last line
 
-> update tenants set schema_name = 'mifostenant_default', schema_username = 'root', schema_password = 'password' where identifier = 'default';
+> update tenants set schema_name = 'mifostenant_default', schema_server = 'localhost', schema_username = 'root', schema_password = 'password' where identifier = 'default';
 
 * MySQL User
 
