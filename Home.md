@@ -2,6 +2,14 @@
 
 ## Apache Fineract Installation for Development
 
+### Apache ActiveMQ
+
+>`wget http://www-eu.apache.org/dist//activemq/5.15.0/apache-activemq-5.15.0-bin.tar.gz`
+
+>`cd apache-activemq-5.15.0`
+
+>`./bin/activemq console`
+
 ### MySQL Configuration
 
 >`:/>nano /etc/mysql/mysql.conf.d/mysqld.cnf`
