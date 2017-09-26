@@ -86,7 +86,7 @@
 
 * Compile Community App
 
->`:/>sudo apt-get install nodejs-legacy`
+>`:/>sudo apt-get install nodejs-legacy npm`
 
 >`:/>cd ~`
 
