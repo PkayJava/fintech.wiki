@@ -78,11 +78,11 @@
 
 >`:/>./gradlew war`
 
->`:/>cp ~/fineract/build/libs/fineract-provider.war ~/apache-tomcat-8.5.16/webapps`
+>`:/>cp ~/fineract/build/libs/fineract-provider.war ~/apache-tomcat-8.5.20/webapps`
 
 * Start Tomcat
 
->`:/>~/apache-tomcat-8.5.16/bin/startup.sh`
+>`:/>~/apache-tomcat-8.5.20/bin/startup.sh`
 
 * Compile Community App
 
