@@ -110,4 +110,4 @@
 
 # Should Be Good GO
 
-### http://community-app:9000?baseApiUrl=http://fineract:8080&tenantIdentifier=default
+### http://community-app:9002?baseApiUrl=http://fineract:8080&tenantIdentifier=default
