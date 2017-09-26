@@ -28,11 +28,11 @@
 
 >`:/>cd ~`
 
->`:/>wget http://www-eu.apache.org/dist/tomcat/tomcat-8/v8.5.16/bin/apache-tomcat-8.5.16.tar.gz`
+>`:/>wget http://www-eu.apache.org/dist/tomcat/tomcat-8/v8.5.20/bin/apache-tomcat-8.5.20.tar.gz`
 
->`:/>tar -zxvf apache-tomcat-8.5.16.tar.gz`
+>`:/>tar -zxvf apache-tomcat-8.5.20.tar.gz`
 
->`:/>cd apache-tomcat-8.5.16`
+>`:/>cd apache-tomcat-8.5.20`
 
 >`:/>nano conf/server.xml`
 
