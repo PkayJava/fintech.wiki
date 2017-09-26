@@ -82,7 +82,7 @@
 
 * Start Tomcat
 
->`:/>~/apache-tomcat-8.5.20/bin/startup.sh`
+>`:/>~/apache-tomcat-8.5.20/bin/catalina.sh run`
 
 * Compile Community App
 
