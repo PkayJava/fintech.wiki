@@ -28,7 +28,7 @@
 
 >`:/>cd ~`
 
->`:/>wget http://www-eu.apache.org/dist/tomcat/tomcat-8/v8.5.20/bin/apache-tomcat-8.5.20.tar.gz`
+>`:/>wget http://www-us.apache.org/dist/tomcat/tomcat-8/v8.5.23/bin/apache-tomcat-8.5.23.tar.gz`
 
 >`:/>tar -zxvf apache-tomcat-8.5.20.tar.gz`
 
