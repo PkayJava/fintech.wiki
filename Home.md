@@ -30,9 +30,9 @@
 
 >`:/>wget http://www-us.apache.org/dist/tomcat/tomcat-8/v8.5.23/bin/apache-tomcat-8.5.23.tar.gz`
 
->`:/>tar -zxvf apache-tomcat-8.5.20.tar.gz`
+>`:/>tar -zxvf apache-tomcat-8.5.23.tar.gz`
 
->`:/>cd apache-tomcat-8.5.20`
+>`:/>cd apache-tomcat-8.5.23`
 
 >`:/>nano conf/server.xml`
 
@@ -78,11 +78,11 @@
 
 >`:/>./gradlew war`
 
->`:/>cp ~/fineract/build/libs/fineract-provider.war ~/apache-tomcat-8.5.20/webapps`
+>`:/>cp ~/fineract/build/libs/fineract-provider.war ~/apache-tomcat-8.5.23/webapps`
 
 * Start Tomcat
 
->`:/>~/apache-tomcat-8.5.20/bin/catalina.sh run`
+>`:/>~/apache-tomcat-8.5.23/bin/catalina.sh run`
 
 * Compile Community App
 
