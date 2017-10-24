@@ -1,11 +1,15 @@
 ### Text / Number / Date / Time / Color / DayMonth
-***	
+***
+HTML Code
+
     <div wicket:id="{logic}Block" class="form-group col-xl-12 col-lg-12 col-md-12 col-sm-12 col-xs-12">
         <label wicket:for="{logic}Field">{logic}</label>
         <input wicket:id="{logic}Field" type="text" class="form-control" />
         <span wicket:id="{logic}Feedback" class="help-block"></span>
     </div>
-***	
+***
+Java Code (Normal Input Text)
+
     protected WebMarkupBlock {logic}Block;
     protected WebMarkupContainer {logic}IContainer;
     protected {type} {logic}Value;
@@ -24,6 +28,8 @@
         this.{logic}IContainer.add(this.{logic}Feedback);
     }
 ***
+Java Code (Color Picker)
+
     protected WebMarkupBlock {logic}Block;
     protected WebMarkupContainer {logic}IContainer;
     protected String {logic}Value;
@@ -42,6 +48,8 @@
         this.{logic}IContainer.add(this.{logic}Feedback);
     }
 ***
+Java Code (Date Picker)
+
     protected WebMarkupBlock {logic}Block;
     protected WebMarkupContainer {logic}IContainer;
     protected Date {logic}Value;
@@ -60,6 +68,8 @@
         this.{logic}IContainer.add(this.{logic}Feedback);
     }
 ***
+Java Code (Date Picker)
+
     protected WebMarkupBlock {logic}Block;
     protected WebMarkupContainer {logic}IContainer;
     protected Date {logic}Value;
@@ -78,6 +88,8 @@
         this.{logic}IContainer.add(this.{logic}Feedback);
     }
 ***
+Java Code (Time Picker)
+
     protected WebMarkupBlock {logic}Block;
     protected WebMarkupContainer {logic}IContainer;
     protected Date {logic}Value;
