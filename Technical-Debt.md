@@ -1,0 +1,5 @@
+It is like your business income tax or your loan interest, it is a must that we need to pay tax or interest yearly or monthly, if we don't pay this year or this month, its value does not clear and it will carry forward to next year or next month, we can't payback if debt amount become bigger, business will bankrupt. in our team if technical debt become more and more, our project code will be messy more and more and it takes year to clean those things or sometime it is impossible to clean due, code side effect, its dependencies, it leads project become difficult to scale, high cost to maintenance, difficulty to understand, just everything become hard and even become discontinue and collapse.
+
+we consider technical debt is a automatic priority to be cleaned as daily, we see it, we clean it.
+
+It is a must to clean any technical debt and keep it low as possible as it could. we would like to keep the project code clean, healthy, wealthy, consistency.
