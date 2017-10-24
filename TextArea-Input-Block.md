@@ -3,9 +3,11 @@
 HTML Code
 
     <div wicket:id="{logic}Block" class="form-group col-xl-12 col-lg-12 col-md-12 col-sm-12 col-xs-12">
-        <label wicket:for="{logic}Field">{logic}</label>
-		<textarea wicket:id="{logic}Field" rows="5" class="form-control"></textarea>
-        <span wicket:id="{logic}Feedback" class="help-block"></span>
+        <wicket:container wicket:id="{logic}IContainer">
+            <label wicket:for="{logic}Field">{logic}</label>
+		    <textarea wicket:id="{logic}Field" rows="5" class="form-control"></textarea>
+            <span wicket:id="{logic}Feedback" class="help-block"></span>
+        </wicket:container>
     </div>
 ***
 Java Code
