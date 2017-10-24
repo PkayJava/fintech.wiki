@@ -5,7 +5,7 @@ HTML Code
     <div wicket:id="{logic}Block" class="form-group">
         <wicket:container wicket:id="{logic}IContainer">
             <label wicket:for="{logic}Field">{logic}</label>
-            <select wicket:id="{logic}Field" class="form-control select2" style="width: 100%;"></select>
+            <select wicket:id="{logic}Field" class="form-control"></select>
             <span wicket:id="{logic}Feedback" class="help-block"></span>
         </wicket:container>
     </div>
