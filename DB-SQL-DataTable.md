@@ -37,6 +37,7 @@ Java Code
     }
 
     protected ItemPanel {logic}Column(String column, IModel<String> display, Map<String, Object> model) {
-        {Type} value = {Type} model.get(jdbcColumn);
-        return new TextCell(value);
+        // {Type} value = {Type} model.get(column);
+        // return new TextCell(value);
+        throw new WicketRuntimeException("Unknown " + column);
     }
