@@ -2,7 +2,7 @@
 ***
 HTML Code
 
-    <div wicket:id="{logic}Block" class="form-group col-xl-12 col-lg-12 col-md-12 col-sm-12 col-xs-12">
+    <div wicket:id="{logic}Block" class="form-group">
         <wicket:container wicket:id="{logic}IContainer">
             <label wicket:for="{logic}Field">{logic}</label>
             <select wicket:id="{logic}Field" class="form-control select2" style="width: 100%;"></select>
@@ -21,7 +21,7 @@ Java Code (Single Choice)
 	
     protected void init{Logic}Block() {
         this.{logic}Provider = new {SingleProviderClass}();
-        this.{logic}Block = new WebMarkupBlock("{logic}Block");
+        this.{logic}Block = new WebMarkupBlock("{logic}Block", Size.Twelve);
         this.form.add(this.{logic}Block);
         this.{logic}IContainer = new WebMarkupContainer("{logic}IContainer");
         this.{logic}Block.add(this.{logic}IContainer);
@@ -43,7 +43,7 @@ Java Code (Multiple Choices)
 	
     protected void init{Logic}Block() {
         this.{logic}Provider = new {MultipleProviderClass}();
-        this.{logic}Block = new WebMarkupBlock("{logic}Block");
+        this.{logic}Block = new WebMarkupBlock("{logic}Block", Size.Twelve);
         this.form.add(this.{logic}Block);
         this.{logic}IContainer = new WebMarkupContainer("{logic}IContainer");
         this.{logic}Block.add(this.{logic}IContainer);
