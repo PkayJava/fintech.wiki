@@ -28,25 +28,27 @@ Java Code
     protected List<IColumn<Map<String, Object>, String>> {logic}Column;
     protected String {logic}Item{Column}Value;
 
-    this.{logic}Block = new WebMarkupBlock("{logic}Block", Size.Twelve_12);
-    this.form.add(this.{logic}Block);
-    this.{logic}IContainer = new WebMarkupContainer("{logic}IContainer");
-    this.{logic}Block.add(this.{logic}IContainer);
-    this.{logic}Popup = new ModalWindow("{logic}Popup");
-    this.{logic}IContainer.add(this.{logic}Popup);
-    this.{logic}Popup.setOnClose(this::{logic}PopupClose);
-    this.{logic}Value = new ArrayList<>();
-    this.{logic}Column = new LinkedList<>();
-    this.{logic}Column.add(new TextColumn(Model.of("{Column}"), "{column}", "{column}", this::{logic}Column));
-    this.{logic}Column.add(new ActionFilterColumn<>(Model.of("Action"), this::{logic}Action, this::{logic}Click));
-    this.{logic}Provider = new ListDataProvider(this.{logic}Value);
-    this.{logic}Table = new DataTable<>("{logic}Table", this.{logic}Column, this.{logic}Provider, 20);
-    this.{logic}IContainer.add(this.{logic}Table);
-    this.{logic}Table.addTopToolbar(new HeadersToolbar<>(this.{logic}Table, this.{logic}Provider));
-    this.{logic}Table.addBottomToolbar(new NoRecordsToolbar(this.{logic}Table));
-    this.{logic}AddLink = new AjaxLink<>("{logic}AddLink");
-    this.{logic}AddLink.setOnClick(this::{logic}AddLinkClick);
-    this.{logic}IContainer.add(this.{logic}AddLink);
+    protected void init{Logic}Block() {
+        this.{logic}Block = new WebMarkupBlock("{logic}Block", Size.Twelve_12);
+        this.form.add(this.{logic}Block);
+        this.{logic}IContainer = new WebMarkupContainer("{logic}IContainer");
+        this.{logic}Block.add(this.{logic}IContainer);
+        this.{logic}Popup = new ModalWindow("{logic}Popup");
+        this.{logic}IContainer.add(this.{logic}Popup);
+        this.{logic}Popup.setOnClose(this::{logic}PopupClose);
+        this.{logic}Value = new ArrayList<>();
+        this.{logic}Column = new LinkedList<>();
+        this.{logic}Column.add(new TextColumn(Model.of("{Column}"), "{column}", "{column}", this::{logic}Column));
+        this.{logic}Column.add(new ActionFilterColumn<>(Model.of("Action"), this::{logic}Action, this::{logic}Click));
+        this.{logic}Provider = new ListDataProvider(this.{logic}Value);
+        this.{logic}Table = new DataTable<>("{logic}Table", this.{logic}Column, this.{logic}Provider, 20);
+        this.{logic}IContainer.add(this.{logic}Table);
+        this.{logic}Table.addTopToolbar(new HeadersToolbar<>(this.{logic}Table, this.{logic}Provider));
+        this.{logic}Table.addBottomToolbar(new NoRecordsToolbar(this.{logic}Table));
+        this.{logic}AddLink = new AjaxLink<>("{logic}AddLink");
+        this.{logic}AddLink.setOnClick(this::{logic}AddLinkClick);
+        this.{logic}IContainer.add(this.{logic}AddLink);
+    }
 
     protected void {logic}Click(String column, Map<String, Object> model, AjaxRequestTarget target) {
         target.add(this.{logic}Table);
