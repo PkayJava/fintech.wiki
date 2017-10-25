@@ -14,7 +14,7 @@ Java Code
     protected WebMarkupBlock {logic}Block;
     protected WebMarkupContainer {logic}VContainer;
     protected {type} {logic}Value;
-    protected ReadOnlyField {logic}View;
+    protected ReadOnlyView {logic}View;
 	
     protected void init{Logic}Block() {
         this.{logic}Block = new WebMarkupBlock("{logic}Block", Size.Twelve);
