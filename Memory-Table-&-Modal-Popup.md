@@ -26,7 +26,8 @@ Java Code
     protected AjaxLink<Void> {logic}AddLink;
     protected ModalWindow {logic}Popup;
     protected List<IColumn<Map<String, Object>, String>> {logic}Column;
-    protected String {logic}Item{Column}Value;
+
+    protected Map<String,Object> popupModel;
 
     protected void init{Logic}Block() {
         this.{logic}Block = new WebMarkupBlock("{logic}Block", Size.Twelve_12);
@@ -66,14 +67,14 @@ Java Code
 
     protected void {logic}PopupClose(String elementId, AjaxRequestTarget target) {
         Map<String, Object> item = new HashMap<>();
-        item.put("{column}", this.{logic}Item{Column}Value);
+        item.put("{column}", this.popupModel.get("{column}");
         this.{logic}Value.add(item);
         target.add(this.{logic}Table);
     }
 
     protected boolean {logic}AddLinkClick(AjaxLink<Void> link, AjaxRequestTarget target) {
         this.{logic}Item{Column}Value = null;
-        this.{logic}Popup.setContent(new {LogicPopupClass}(this.{logic}Popup.getContentId(), this.{logic}Popup, this));
+        this.{logic}Popup.setContent(new {LogicPopupClass}({popupName}, this.{logic}Popup, this.popupModel));
         this.{logic}Popup.show(target);
         return false;
     }
