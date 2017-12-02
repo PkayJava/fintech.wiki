@@ -4,7 +4,9 @@ HTML Code
 
     <div wicket:id="{logic}Block" class="form-group">
         <wicket:container wicket:id="{logic}IContainer">
-            <label wicket:for="{logic}Field">{logic}</label>
+            <label wicket:for="{logic}Field">
+                <wicket:message key="{logic}Field">{{logic}Field}</wicket:message>
+            </label>
             <select wicket:id="{logic}Field" class="form-control"></select>
             <span wicket:id="{logic}Feedback" class="help-block"></span>
         </wicket:container>
@@ -26,7 +28,6 @@ Java Code (Single Choice)
         this.{logic}Block.add(this.{logic}IContainer);
         this.{logic}Provider = new {SingleProviderClass}();
         this.{logic}Field = new Select2SingleChoice<>("{logic}Field", new PropertyModel<>(this, "{logic}Value"), this.{logic}Provider);
-        this.{logic}Field.setLabel(Model.of("{Logic}"));
         this.{logic}IContainer.add(this.{logic}Field);
         this.{logic}Feedback = new TextFeedbackPanel("{logic}Feedback", this.{logic}Field);
         this.{logic}IContainer.add(this.{logic}Feedback);
@@ -48,7 +49,6 @@ Java Code (Multiple Choices)
         this.{logic}Block.add(this.{logic}IContainer);
         this.{logic}Provider = new {MultipleProviderClass}();
         this.{logic}Field = new Select2MultipleChoice<>("{logic}Field", new PropertyModel<>(this, "{logic}Value"), this.{logic}Provider);
-        this.{logic}Field.setLabel(Model.of("{Logic}"));
         this.{logic}IContainer.add(this.{logic}Field);
         this.{logic}Feedback = new TextFeedbackPanel("{logic}Feedback", this.{logic}Field);
         this.{logic}IContainer.add(this.{logic}Feedback);
