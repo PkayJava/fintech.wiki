@@ -4,8 +4,10 @@ HTML Code
 
     <div wicket:id="{logic}Block" class="form-group">
         <wicket:container wicket:id="{logic}IContainer">
-            <label wicket:for="{logic}Field">{logic}</label>
-		    <textarea wicket:id="{logic}Field" rows="5" class="form-control"></textarea>
+            <label wicket:for="{logic}Field">
+                 <wicket:message key="{logic}Field">{{logic}Field}</wicket:message>
+            </label>
+            <textarea wicket:id="{logic}Field" rows="5" class="form-control"></textarea>
             <span wicket:id="{logic}Feedback" class="help-block"></span>
         </wicket:container>
     </div>
@@ -24,7 +26,6 @@ Java Code
         this.{logic}IContainer = new WebMarkupContainer("{logic}IContainer");
         this.{logic}Block.add(this.{logic}IContainer);
         this.{logic}Field = new TextArea<>("{logic}Field", new PropertyModel<>(this, "{logic}Value"));
-        this.{logic}Field.setLabel(Model.of("{Logic}"));
         this.{logic}IContainer.add(this.{logic}Field);
         this.{logic}Feedback = new TextFeedbackPanel("{logic}Feedback", this.{logic}Field);
         this.{logic}IContainer.add(this.{logic}Feedback);
