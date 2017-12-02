@@ -4,7 +4,9 @@ HTML Code
 
     <div wicket:id="{logic}Block" class="form-group">
         <wicket:container wicket:id="{logic}VContainer">
-            <label>{logic}</label>
+            <label>
+                <wicket:message key="{logic}View">{{logic}View}</wicket:message>
+            </label>
             <div wicket:id="{logic}View" class="form-control"></div>
         </wicket:container>
     </div>
@@ -13,7 +15,7 @@ Java Code
 
     protected WebMarkupBlock {logic}Block;
     protected WebMarkupContainer {logic}VContainer;
-    protected {type} {logic}Value;
+    protected String {logic}Value;
     protected ReadOnlyView {logic}View;
 	
     protected void init{Logic}Block() {
