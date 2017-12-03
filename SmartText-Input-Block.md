@@ -17,7 +17,7 @@ Java Code (Normal Input Text)
     protected WebMarkupBlock {logic}Block;
     protected WebMarkupContainer {logic}IContainer;
     protected String {logic}Value;
-    protected {SmartTextProvider} {logic}Provider;
+    protected        {logic}Provider;
     protected SmartTextField {logic}Field;
     protected TextFeedbackPanel {logic}Feedback;
 	
@@ -26,7 +26,7 @@ Java Code (Normal Input Text)
         this.form.add(this.{logic}Block);
         this.{logic}IContainer = new WebMarkupContainer("{logic}IContainer");
         this.{logic}Block.add(this.{logic}IContainer);
-        this.{logic}Provider = new {SmartTextProvider}();
+        this.{logic}Provider = new          ();
         this.{logic}Field = new SmartTextField("{logic}Field", new PropertyModel<>(this, "{logic}Value"), this.{logic}Provider);
         this.{logic}IContainer.add(this.{logic}Field);
         this.{logic}Feedback = new TextFeedbackPanel("{logic}Feedback", this.{logic}Field);
