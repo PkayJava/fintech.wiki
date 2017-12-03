@@ -31,25 +31,6 @@ Java Code (Normal Input Text)
         this.{logic}IContainer.add(this.{logic}Feedback);
     }
 ***
-Java Code (Color Picker)
-
-    protected WebMarkupBlock {logic}Block;
-    protected WebMarkupContainer {logic}IContainer;
-    protected String {logic}Value;
-    protected ColorTextField {logic}Field;
-    protected TextFeedbackPanel {logic}Feedback;
-	
-    protected void init{Logic}Block() {
-        this.{logic}Block = new WebMarkupBlock("{logic}Block", Size.Six_6);
-        this.form.add(this.{logic}Block);
-        this.{logic}IContainer = new WebMarkupContainer("{logic}IContainer");
-        this.{logic}Block.add(this.{logic}IContainer);
-        this.{logic}Field = new ColorTextField("{logic}Field", new PropertyModel<>(this, "{logic}Value"));
-        this.{logic}IContainer.add(this.{logic}Field);
-        this.{logic}Feedback = new TextFeedbackPanel("{logic}Feedback", this.{logic}Field);
-        this.{logic}IContainer.add(this.{logic}Feedback);
-    }
-***
 Java Code (Date Picker)
 
     protected WebMarkupBlock {logic}Block;
@@ -69,7 +50,26 @@ Java Code (Date Picker)
         this.{logic}IContainer.add(this.{logic}Feedback);
     }
 ***
-Java Code (Date Picker)
+Java Code (Color Picker)
+
+    protected WebMarkupBlock {logic}Block;
+    protected WebMarkupContainer {logic}IContainer;
+    protected String {logic}Value;
+    protected ColorTextField {logic}Field;
+    protected TextFeedbackPanel {logic}Feedback;
+	
+    protected void init{Logic}Block() {
+        this.{logic}Block = new WebMarkupBlock("{logic}Block", Size.Six_6);
+        this.form.add(this.{logic}Block);
+        this.{logic}IContainer = new WebMarkupContainer("{logic}IContainer");
+        this.{logic}Block.add(this.{logic}IContainer);
+        this.{logic}Field = new ColorTextField("{logic}Field", new PropertyModel<>(this, "{logic}Value"));
+        this.{logic}IContainer.add(this.{logic}Field);
+        this.{logic}Feedback = new TextFeedbackPanel("{logic}Feedback", this.{logic}Field);
+        this.{logic}IContainer.add(this.{logic}Feedback);
+    }
+***
+Java Code (DayMonth Picker)
 
     protected WebMarkupBlock {logic}Block;
     protected WebMarkupContainer {logic}IContainer;
