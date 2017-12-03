@@ -21,7 +21,7 @@ Java Code (Normal Input Text)
     protected TextFeedbackPanel {logic}Feedback;
 	
     protected void init{Logic}Block() {
-        this.{logic}Block = new WebMarkupBlock("{logic}Block", Size.Twelve);
+        this.{logic}Block = new WebMarkupBlock("{logic}Block", Size.Six_6);
         this.form.add(this.{logic}Block);
         this.{logic}IContainer = new WebMarkupContainer("{logic}IContainer");
         this.{logic}Block.add(this.{logic}IContainer);
@@ -40,7 +40,7 @@ Java Code (Color Picker)
     protected TextFeedbackPanel {logic}Feedback;
 	
     protected void init{Logic}Block() {
-        this.{logic}Block = new WebMarkupBlock("{logic}Block", Size.Twelve);
+        this.{logic}Block = new WebMarkupBlock("{logic}Block", Size.Six_6);
         this.form.add(this.{logic}Block);
         this.{logic}IContainer = new WebMarkupContainer("{logic}IContainer");
         this.{logic}Block.add(this.{logic}IContainer);
@@ -59,7 +59,7 @@ Java Code (Date Picker)
     protected TextFeedbackPanel {logic}Feedback;
 	
     protected void init{Logic}Block() {
-        this.{logic}Block = new WebMarkupBlock("{logic}Block", Size.Twelve);
+        this.{logic}Block = new WebMarkupBlock("{logic}Block", Size.Six_6);
         this.form.add(this.{logic}Block);
         this.{logic}IContainer = new WebMarkupContainer("{logic}IContainer");
         this.{logic}Block.add(this.{logic}IContainer);
@@ -78,7 +78,7 @@ Java Code (Date Picker)
     protected TextFeedbackPanel {logic}Feedback;
 	
     protected void init{Logic}Block() {
-        this.{logic}Block = new WebMarkupBlock("{logic}Block", Size.Twelve);
+        this.{logic}Block = new WebMarkupBlock("{logic}Block", Size.Six_6);
         this.form.add(this.{logic}Block);
         this.{logic}IContainer = new WebMarkupContainer("{logic}IContainer");
         this.{logic}Block.add(this.{logic}IContainer);
@@ -97,7 +97,7 @@ Java Code (Time Picker)
     protected TextFeedbackPanel {logic}Feedback;
 	
     protected void init{Logic}Block() {
-        this.{logic}Block = new WebMarkupBlock("{logic}Block", Size.Twelve);
+        this.{logic}Block = new WebMarkupBlock("{logic}Block", Size.Six_6);
         this.form.add(this.{logic}Block);
         this.{logic}IContainer = new WebMarkupContainer("{logic}IContainer");
         this.{logic}Block.add(this.{logic}IContainer);
