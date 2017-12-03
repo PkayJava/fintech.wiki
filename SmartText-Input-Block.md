@@ -7,7 +7,7 @@ HTML Code
             <label wicket:for="{logic}Field">
                 <wicket:message key="{logic}Field">{{logic}Field}</wicket:message>
             </label>
-            <input wicket:id="{logic}Field" type="text" class="form-control" />
+            <input type="text" wicket:id="{logic}Field" class="form-control" />
             <span wicket:id="{logic}Feedback" class="help-block"></span>
         </wicket:container>
     </div>
