@@ -16,8 +16,8 @@ Java Code (Normal Input Text)
 
     protected WebMarkupBlock {logic}Block;
     protected WebMarkupContainer {logic}IContainer;
-    protected {type} {logic}Value;
-    protected TextField<{type}> {logic}Field;
+    protected String {logic}Value;
+    protected TextField<String> {logic}Field;
     protected TextFeedbackPanel {logic}Feedback;
 	
     protected void init{Logic}Block() {
