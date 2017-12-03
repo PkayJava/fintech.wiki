@@ -21,7 +21,7 @@ Java Code
     protected TextFeedbackPanel {logic}Feedback;
 	
     protected void init{Logic}Block() {
-        this.{logic}Block = new WebMarkupBlock("{logic}Block", Size.Twelve);
+        this.{logic}Block = new WebMarkupBlock("{logic}Block", Size.Six);
         this.form.add(this.{logic}Block);
         this.{logic}IContainer = new WebMarkupContainer("{logic}IContainer");
         this.{logic}Block.add(this.{logic}IContainer);
