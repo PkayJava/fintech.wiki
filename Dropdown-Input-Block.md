@@ -16,7 +16,7 @@ Java Code (Single Choice)
 
     protected WebMarkupBlock {logic}Block;
     protected WebMarkupContainer {logic}IContainer;
-    protected {SingleProviderClass} {logic}Provider;
+    protected                    {logic}Provider;
     protected Option {logic}Value;
     protected Select2SingleChoice<Option> {logic}Field;
     protected TextFeedbackPanel {logic}Feedback;
@@ -26,7 +26,7 @@ Java Code (Single Choice)
         this.form.add(this.{logic}Block);
         this.{logic}IContainer = new WebMarkupContainer("{logic}IContainer");
         this.{logic}Block.add(this.{logic}IContainer);
-        this.{logic}Provider = new {SingleProviderClass}();
+        this.{logic}Provider = new            ();
         this.{logic}Field = new Select2SingleChoice<>("{logic}Field", new PropertyModel<>(this, "{logic}Value"), this.{logic}Provider);
         this.{logic}IContainer.add(this.{logic}Field);
         this.{logic}Feedback = new TextFeedbackPanel("{logic}Feedback", this.{logic}Field);
@@ -37,7 +37,7 @@ Java Code (Multiple Choices)
 
     protected WebMarkupBlock {logic}Block;
     protected WebMarkupContainer {logic}IContainer;
-    protected {MultipleProviderClass} {logic}Provider;
+    protected                    {logic}Provider;
     protected List<Option> {logic}Value;
     protected Select2MultipleChoice<Option> {logic}Field;
     protected TextFeedbackPanel {logic}Feedback;
@@ -47,7 +47,7 @@ Java Code (Multiple Choices)
         this.form.add(this.{logic}Block);
         this.{logic}IContainer = new WebMarkupContainer("{logic}IContainer");
         this.{logic}Block.add(this.{logic}IContainer);
-        this.{logic}Provider = new {MultipleProviderClass}();
+        this.{logic}Provider = new          ();
         this.{logic}Field = new Select2MultipleChoice<>("{logic}Field", new PropertyModel<>(this, "{logic}Value"), this.{logic}Provider);
         this.{logic}IContainer.add(this.{logic}Field);
         this.{logic}Feedback = new TextFeedbackPanel("{logic}Feedback", this.{logic}Field);
