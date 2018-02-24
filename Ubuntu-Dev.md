@@ -74,6 +74,12 @@
 
 >`mifostenant-default to mifostenant_default`
 
+* ActiveMQ Connection
+
+> `nano fineract-provider/src/main/java/org/apache/fineract/notification/config/MessagingConfiguration.java`
+
+> change localhost to your IP
+
 * Packaging war file
 
 >`:/>./gradlew war`
