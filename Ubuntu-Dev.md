@@ -104,6 +104,12 @@
 
 >`:/>nano Gruntfile.js (change localhost to 0.0.0.0)`
 
+>`:/>nano app/scripts/modules/configurations.js (remove /fineract-provider)`
+
+>`:/>nano app/scripts/services/AuthenticationService.js (remove /fineract-provider)`
+
+>`:/>nano app/scripts/services/ResourceFactoryProvider.js (remove /fineract-provider)`
+
 >`:/>sudo npm install -g bower`
 
 >`:/>sudo npm install -g grunt-cli`
