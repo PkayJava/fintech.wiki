@@ -1,5 +1,6 @@
 /etc/netplan/01-netcfg.yaml
-
+[source,yaml]
+----
 network:
   version: 2
   renderer: networkd
@@ -11,3 +12,4 @@ network:
         search: [home.com]
         addresses:
           - 192.168.1.1
+----
