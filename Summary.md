@@ -1,0 +1,28 @@
+- Clients
+    - Clients
+    - Groups
+    - Centers
+- Accounting
+    - Frequent Postings
+    - Add Journal Entries
+    - Search Journal Entries
+    - Accounts Linked to Financial Activities
+    - Migrate Openning Balances (Office-wise)
+    - Chart of Accounts
+    - Closing Entires
+    - Accounting Rules
+    - Accruals
+    - Provisioning Entries
+- Reports
+    - Clients
+    - Loans
+    - Savings
+    - Funds
+    - Accounting
+    - XBRL
+- Admin
+    - ~~Users~~
+    - Organization
+    - System
+    - Products
+    - Templates
