@@ -82,6 +82,10 @@
         - ~~Configurations~~
         - Account Number Preferences
         - External Services
+            - ~~S3 Amazon Service Configuration~~
+            - ~~Email Service Configuration~~
+            - ~~SMS Service Configuration~~
+            - Notification Configuration
         - Two-Factor Configuration
     - Products
         - Loan Products
