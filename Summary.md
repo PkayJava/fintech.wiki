@@ -43,5 +43,28 @@
         - AdHocQuery
         - Bulk import
     - System
+        - Manage Data tables
+        - Manage Codes
+        - Manage Roles and Permissions
+        - Configure Maker Checker Tasks
+        - Manage Hooks
+        - Entity To Entity Mapping
+        - Manage Surveys
+        - Audit Trails
+        - Manage Reports
+        - Scheduler Jobs
+        - Configurations
+        - Account Number Preferences
+        - External Services
+        - Two-Factor Configuration
     - Products
+        - Loan Products
+        - Savings Products
+        - Share Products
+        - Charges
+        - Products Mix
+        - Fixed Deposit Products
+        - Recurring Deposit Products
+        - Manage Tax Configurations
+        - Floating Rates
     - Templates
