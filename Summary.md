@@ -65,6 +65,12 @@
     - System
         - ~~Manage Data tables~~
         - Manage Codes
+            - ~~Code DataTable~~
+            - ~~CodeValue DataTable~~
+            - ~~Create Code~~
+            - ~~Create CodeValue~~
+            - Delete Code
+            - Delete CodeValue
         - Manage Roles and Permissions
         - Configure Maker Checker Tasks
         - Manage Hooks
