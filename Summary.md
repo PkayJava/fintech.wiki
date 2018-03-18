@@ -56,7 +56,7 @@
         - ~~Currency Configuration~~
         - ~Manage Funds~
         - Bulk Loan Reassignment
-        - Teller / Cashier Management
+        - ~~Teller / Cashier Management~~
         - Working Days
         - Payment Type
         - SMS Campaings
