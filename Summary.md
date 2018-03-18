@@ -25,6 +25,23 @@
         - ~~Create User~~
         - ~~Browse / Search Users~~
     - Organization
+        - Manage Offices
+        - Manage Holidays
+        - Manage Employees
+        - Standing Instructions History
+        - Fund Mapping
+        - Password Preferences
+        - Loan Provisioning Criteria
+        - Entity Data Table Checks
+        - Currency Configuration
+        - Manage Funds
+        - Bulk Loan Reassignment
+        - Teller / Cashier Management
+        - Working Days
+        - Payment Type
+        - SMS Campaings
+        - AdHocQuery
+        - Bulk import
     - System
     - Products
     - Templates
