@@ -89,6 +89,13 @@
         - Two-Factor Configuration
     - Products
         - Loan Products
+            - Details
+            - Currency
+            - Terms
+            - Settings
+            - Charges
+            - Accounting
+            - Preview
         - Savings Products
         - Share Products
         - Charges
