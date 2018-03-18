@@ -58,7 +58,7 @@
         - Bulk Loan Reassignment
         - ~~Teller / Cashier Management~~
         - ~~Working Days~~
-        - Payment Type
+        - ~~Payment Type~~
         - SMS Campaings
         - AdHocQuery
         - Bulk import
