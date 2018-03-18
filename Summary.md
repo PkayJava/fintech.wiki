@@ -25,7 +25,7 @@
     - Accounting
     - XBRL
 - Admin
-    - ~~Users~~
+    - Users
         - ~~Create User~~
         - Delete User
         - ~~Update Password~~
@@ -33,6 +33,10 @@
         - ~~DataTable~~
     - Organization
         - Manage Offices
+            - ~~Create Office~~
+            - ~~DataTable~~
+            - ~~Modify Office~~
+            - Import Office
         - Manage Holidays
         - Manage Employees
         - Standing Instructions History
