@@ -50,10 +50,10 @@
             - Import Employee
         - Standing Instructions History
         - Fund Mapping
-        - Password Preferences
+        - ~~Password Preferences~~
         - Loan Provisioning Criteria
         - Entity Data Table Checks
-        - Currency Configuration
+        - ~~Currency Configuration~~
         - Manage Funds
         - Bulk Loan Reassignment
         - Teller / Cashier Management
