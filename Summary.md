@@ -63,7 +63,7 @@
         - AdHocQuery
         - Bulk import
     - System
-        - Manage Data tables
+        - ~~Manage Data tables~~
         - Manage Codes
         - Manage Roles and Permissions
         - Configure Maker Checker Tasks
