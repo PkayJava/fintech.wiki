@@ -1,5 +1,9 @@
 - Clients
     - Clients
+        - Show Closed
+        - Import Clients
+        - Create Client
+        - DataTable
     - Groups
     - Centers
 - Accounting
@@ -23,7 +27,7 @@
 - Admin
     - ~~Users~~
         - ~~Create User~~
-        - ~~Browse / Search Users~~
+        - ~~DataTable~~
     - Organization
         - Manage Offices
         - Manage Holidays
