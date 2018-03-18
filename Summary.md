@@ -79,7 +79,7 @@
         - Audit Trails
         - Manage Reports
         - Scheduler Jobs
-        - Configurations
+        - ~~Configurations~~
         - Account Number Preferences
         - External Services
         - Two-Factor Configuration
