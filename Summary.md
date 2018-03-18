@@ -54,7 +54,7 @@
         - Loan Provisioning Criteria
         - Entity Data Table Checks
         - ~~Currency Configuration~~
-        - Manage Funds
+        - ~Manage Funds~
         - Bulk Loan Reassignment
         - Teller / Cashier Management
         - Working Days
