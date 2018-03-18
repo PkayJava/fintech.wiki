@@ -38,6 +38,11 @@
             - ~~Modify Office~~
             - Import Office
         - Manage Holidays
+            - ~~Create Holiday~~
+            - ~~DataTable~~
+            - Modify Holiday / Modify Activated Holiday
+            - Delete Holiday
+            - Activate Holiday
         - Manage Employees
         - Standing Instructions History
         - Fund Mapping
