@@ -27,6 +27,9 @@
 - Admin
     - ~~Users~~
         - ~~Create User~~
+        - Delete User
+        - ~~Update Password~~
+        - ~~Modify User~~
         - ~~DataTable~~
     - Organization
         - Manage Offices
