@@ -99,6 +99,10 @@
         - Savings Products
         - Share Products
         - Charges
+            - Loan
+            - Savings & Deposits
+            - Client
+            - Shares
         - Products Mix
         - Fixed Deposit Products
         - Recurring Deposit Products
