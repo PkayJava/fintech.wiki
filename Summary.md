@@ -44,6 +44,10 @@
             - Delete Holiday
             - Activate Holiday
         - Manage Employees
+            - ~~DataTable~~
+            - ~~Create Employee~~
+            - ~~Modify Employee~~
+            - Import Employee
         - Standing Instructions History
         - Fund Mapping
         - Password Preferences
