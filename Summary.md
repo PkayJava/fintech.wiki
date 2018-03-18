@@ -73,7 +73,7 @@
             - Delete CodeValue
         - ~~Manage Roles and Permissions~~
         - ~~Configure Maker Checker Tasks~~
-        - Manage Hooks
+        - ~~Manage Hooks~~
         - Entity To Entity Mapping
         - Manage Surveys
         - Audit Trails
