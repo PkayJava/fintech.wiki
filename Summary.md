@@ -57,7 +57,7 @@
         - ~Manage Funds~
         - Bulk Loan Reassignment
         - ~~Teller / Cashier Management~~
-        - Working Days
+        - ~~Working Days~~
         - Payment Type
         - SMS Campaings
         - AdHocQuery
