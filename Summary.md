@@ -27,7 +27,7 @@
         - ~~Create~~
         - ~~Delete~~
         - ~~Modify~~
-    - Accruals
+    - ~~Accruals~~
     - Provisioning Entries
 - Reports
     - Clients
