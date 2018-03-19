@@ -108,5 +108,8 @@
         - Fixed Deposit Products
         - Recurring Deposit Products
         - Manage Tax Configurations
-        - Floating Rates
+        - ~~Floating Rates~~
+            - ~~DataTable~~
+            - ~~Create Floating Rate~~
+            - ~~Modify Floating Rate~~
     - Templates
