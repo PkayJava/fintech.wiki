@@ -12,7 +12,12 @@
     - Search Journal Entries
     - Accounts Linked to Financial Activities
     - Migrate Openning Balances (Office-wise)
-    - Chart of Accounts
+    - ~~Chart of Accounts~~
+        - ~~Accounts Browse~~
+        - ~~Accounts Hierarchy~~
+        - ~~Disable Account~~
+        - ~~Delete Account~~
+        - ~~Modify Account~~
     - Closing Entires
     - Accounting Rules
     - Accruals
