@@ -22,7 +22,11 @@
         - ~~Create~~
         - ~~Delete~~
         - ~~DataTable~~
-    - Accounting Rules
+    - ~~Accounting Rules~~
+        - ~~DataTable~~
+        - ~~Create~~
+        - ~~Delete~~
+        - ~~Modify~~
     - Accruals
     - Provisioning Entries
 - Reports
