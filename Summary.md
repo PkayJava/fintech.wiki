@@ -98,11 +98,12 @@
             - Preview
         - Savings Products
         - Share Products
-        - Charges
-            - Loan
-            - Savings & Deposits
-            - Client
-            - Shares
+        - ~~Charges~~
+            - ~~Loan~~
+            - ~~Savings & Deposits~~
+            - ~~Client~~
+            - ~~Shares~~
+            - ~~DataTable~~
         - Products Mix
         - Fixed Deposit Products
         - Recurring Deposit Products
