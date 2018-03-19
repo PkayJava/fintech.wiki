@@ -18,7 +18,10 @@
         - ~~Disable Account~~
         - ~~Delete Account~~
         - ~~Modify Account~~
-    - Closing Entires
+    - ~~Closing Entries~~
+        - ~~Create~~
+        - ~~Delete~~
+        - ~~DataTable~~
     - Accounting Rules
     - Accruals
     - Provisioning Entries
