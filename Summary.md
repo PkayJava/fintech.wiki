@@ -119,12 +119,15 @@
         - Products Mix
         - Fixed Deposit Products
         - Recurring Deposit Products
-        - Manage Tax Configurations
+        - ~~Manage Tax Configurations~~
             - ~~Manage Tax Components~~
                 - ~~DataTable~~
                 - ~~Create~~
                 - ~~Modify~~
-            - Manage Tax Groups
+            - ~~Manage Tax Groups~~
+                - ~~DataTable~~
+                - ~~Create~~
+                - ~~Modify~~
         - ~~Floating Rates~~
             - ~~DataTable~~
             - ~~Create Floating Rate~~
