@@ -100,16 +100,31 @@
             - Notification Configuration
         - Two-Factor Configuration
     - Products
-        - Loan Products
-            - Details
-            - Currency
-            - Terms
-            - Settings
-            - Charges
-            - Accounting
-            - Preview
-        - Savings Products
-        - Share Products
+        - ~~Loan Products~~
+            - ~~Details~~
+            - ~~Currency~~
+            - ~~Terms~~
+            - ~~Settings~~
+            - ~~Charges~~
+            - ~~Accounting~~
+            - ~~Preview~~
+        - ~~Savings Products~~
+            - ~~Details~~
+            - ~~Currency~~
+            - ~~Terms~~
+            - ~~Settings~~
+            - ~~Charges~~
+            - ~~Accounting~~
+            - ~~Preview~~
+        - ~~Share Products~~
+            - ~~Details~~
+            - ~~Currency~~
+            - ~~Terms~~
+            - ~~Settings~~
+            - ~~MarketPrice~~
+            - ~~Charges~~
+            - ~~Accounting~~
+            - ~~Preview~~
         - ~~Charges~~
             - ~~Loan~~
             - ~~Savings & Deposits~~
@@ -117,8 +132,24 @@
             - ~~Shares~~
             - ~~DataTable~~
         - Products Mix
-        - Fixed Deposit Products
-        - Recurring Deposit Products
+        - ~~Fixed Deposit Products~~
+            - ~~Details~~
+            - ~~Currency~~
+            - ~~Terms~~
+            - ~~Settings~~
+            - ~~InterestRateChart~~
+            - ~~Charges~~
+            - ~~Accounting~~
+            - ~~Preview~~
+        - ~~Recurring Deposit Products~~
+            - ~~Details~~
+            - ~~Currency~~
+            - ~~Terms~~
+            - ~~Settings~~
+            - ~~InterestRateChart~~
+            - ~~Charges~~
+            - ~~Accounting~~
+            - ~~Preview~~
         - ~~Manage Tax Configurations~~
             - ~~Manage Tax Components~~
                 - ~~DataTable~~
