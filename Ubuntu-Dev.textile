@@ -96,7 +96,7 @@ change localhost to your IP*
 
 *Compile Community App*
 
-<pre><code>:/>sudo apt-get install nodejs-legacy npm
+<pre><code>:/>sudo apt-get install nodejs npm
 :/>git clone https://github.com/openMF/community-app.git
 :/>cd community-app
 </code></pre>
