@@ -101,17 +101,14 @@ change localhost to your IP*
 :/>cd community-app
 </code></pre>
 
-change https to http
+<pre><code># change https to http
+:/>nano app/scripts/initialTasks.js</code></pre>
 
-<pre><code>:/>nano app/scripts/initialTasks.js</code></pre>
+<pre><code># change localhost to 0.0.0.0
+:/>nano Gruntfile.js</code></pre>
 
-change localhost to 0.0.0.0
-
-<pre><code>:/>nano Gruntfile.js</code></pre>
-
-remove /fineract-provider
-
-<pre><code>:/>nano app/scripts/modules/configurations.js
+<pre><code># remove /fineract-provider
+:/>nano app/scripts/modules/configurations.js
 :/>nano app/scripts/services/AuthenticationService.js
 :/>nano app/scripts/services/ResourceFactoryProvider.js</code></pre>
 
