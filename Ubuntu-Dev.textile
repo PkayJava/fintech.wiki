@@ -112,6 +112,16 @@ change localhost to your IP*
 :/>nano app/scripts/services/AuthenticationService.js
 :/>nano app/scripts/services/ResourceFactoryProvider.js</code></pre>
 
+<pre><code>:/>nano index.html</code></pre>
+
+<pre><code><html>
+
+<head>
+<meta http-equiv="refresh" content="0; url=http://mifos.angkorteam.com/app/?baseApiUrl=http://corebank.angkorteam.com&tenantIdentifier=default" />
+</head>
+</html>
+</code></pre>
+
 <pre><code>:/>sudo npm install -g bower
 :/>sudo npm install -g grunt-cli
 :/>bower install
