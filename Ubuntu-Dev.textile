@@ -117,7 +117,7 @@ change localhost to your IP*
 <pre><code><html>
 
 <head>
-<meta http-equiv="refresh" content="0; url=http://mifos.angkorteam.com/app/?baseApiUrl=http://corebank.angkorteam.com&tenantIdentifier=default" />
+<meta http-equiv="refresh" content="0; url=http://localhost/app/?baseApiUrl=http://localhost&tenantIdentifier=default" />
 </head>
 </html>
 </code></pre>
