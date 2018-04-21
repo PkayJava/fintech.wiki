@@ -1,0 +1,126 @@
+*Welcome to the FinTech wiki!*
+
+Apache Fineract Installation for Development
+
+*Apache ActiveMQ*
+
+<pre><code>:/>wget http://www-us.apache.org/dist//activemq/5.15.3/apache-activemq-5.15.3-bin.tar.gz
+:/>tar -zxvf apache-activemq-5.15.3-bin.tar.gz
+:/>cd apache-activemq-5.15.3
+:/>./bin/activemq console</code></pre>
+
+*MySQL Configuration*
+
+<pre><code>:/>nano /etc/mysql/mysql.conf.d/mysqld.cnf</code></pre>
+
+<pre><code>[mysqld]
+sql_mode = ''
+</code></pre>
+
+*MySQL Create Default Tenants DB*
+
+<pre><code>mysql:/>create database mifostenant_default;
+mysql:/>create database mifosplatform_tenants;</code></pre>
+
+*Apache Tomcat Configuration*
+
+<pre><code>:/>wget http://www-us.apache.org/dist/tomcat/tomcat-9/v9.0.7/bin/apache-tomcat-9.0.7.tar.gz
+:/>tar -zxvf apache-tomcat-9.0.7.tar.gz
+:/>cd apache-tomcat-9.0.7
+:/>nano conf/server.xml</code></pre>
+
+<pre><code><GlobalNamingResources>
+     <Resource type="javax.sql.DataSource"
+               name="jdbc/mifosplatform-tenants"
+               factory="org.apache.tomcat.jdbc.pool.DataSourceFactory"
+               driverClassName="org.drizzle.jdbc.DrizzleDriver"
+               url="jdbc:mysql:thin://localhost:3306/mifosplatform_tenants"
+               username="root"
+               password="password"
+               initialSize="3"
+               maxActive="10"
+               maxIdle="6"
+               minIdle="3"
+               validationQuery="SELECT 1"
+               testOnBorrow="true"
+               testOnReturn="true"
+               testWhileIdle="true"
+               timeBetweenEvictionRunsMillis="30000"
+               minEvictableIdleTimeMillis="60000"
+               logAbandoned="true"
+               suspectTimeout="60" />
+</GlobalNamingResources></code></pre>
+
+<pre><code>:/>wget -O lib/drizzle-jdbc-1.4.jar http://central.maven.org/maven2/org/drizzle/jdbc/drizzle-jdbc/1.4/drizzle-jdbc-1.4.jar</code></pre>
+
+*Compile Apache Fineract*
+
+<pre><code>:/>git clone https://github.com/apache/fineract.git
+:/>cd fineract</code></pre>
+
+*Disable Https (Remove requires-channel="https")*
+
+<pre><code>:/>nano fineract-provider/src/main/resources/META-INF/spring/securityContext.xml</code></pre>
+
+*Update Tenants (default)*
+
+<pre><code>:/>nano fineract-provider/src/main/resources/sql/migrations/list_db/V1__mifos-platform-shared-tenants.sql</code></pre>
+
+*Add to the last line*
+
+<pre><code>update tenants set schema_name = 'mifostenant_default', schema_server = 'localhost', schema_username = 'root', schema_password = 'password' where identifier = 'default';</code></pre>
+
+*MySQL User*
+
+<pre><code>:/>nano fineract-provider/build.gradle</code></pre>
+
+<pre><code>project.ext.mysqlUser='root'
+project.ext.mysqlPassword='password'</code></pre>
+
+<pre><code>mifostenant-default to mifostenant_default</code></pre>
+
+*ActiveMQ Connection*
+
+<pre><code>:/>nano fineract-provider/src/main/java/org/apache/fineract/notification/config/MessagingConfiguration.java</code></pre>
+
+change localhost to your IP*
+
+*Packaging war file*
+
+<pre><code>:/>./gradlew war
+:/>cp ~/fineract/build/libs/fineract-provider.war apache-tomcat-9.0.7/webapps</code></pre>
+
+*Start Tomcat*
+
+<pre><code>apache-tomcat-9.0.7/bin/catalina.sh run</code></pre>
+
+*Compile Community App*
+
+<pre><code>:/>sudo apt-get install nodejs-legacy npm
+:/>git clone https://github.com/openMF/community-app.git
+:/>cd community-app
+</code></pre>
+
+change https to http
+
+<pre><code>:/>nano app/scripts/initialTasks.js</code></pre>
+
+change localhost to 0.0.0.0
+
+<pre><code>:/>nano Gruntfile.js</code></pre>
+
+remove /fineract-provider
+
+<pre><code>:/>nano app/scripts/modules/configurations.js
+:/>nano app/scripts/services/AuthenticationService.js
+:/>nano app/scripts/services/ResourceFactoryProvider.js</code></pre>
+
+<pre><code>:/>sudo npm install -g bower
+:/>sudo npm install -g grunt-cli
+:/>bower install
+:/>npm install
+:/>grunt serve</code></pre>
+
+Should Be Good GO
+
+http://community-app:9002?baseApiUrl=http://fineract:8080&tenantIdentifier=default
