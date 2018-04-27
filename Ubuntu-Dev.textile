@@ -6,30 +6,35 @@ Apache Fineract Installation for Development
 
 <pre><code>:/>wget http://www-us.apache.org/dist//activemq/5.15.3/apache-activemq-5.15.3-bin.tar.gz
 :/>tar -zxvf apache-activemq-5.15.3-bin.tar.gz
-:/>cd apache-activemq-5.15.3
+:/>mv apache-activemq-5.15.3 /opt/activemq-5.15.3
+:/>cd /opt/activemq-5.15.3
 :/>./bin/activemq console</code></pre>
+
+*Docker MySQL*
+
+<pre><code>:/>mkdir -p /opt/docker/mysql
+:/>docker run --name mysql -v /opt/docker/mysql:/var/lib/mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=mysql -d mysql:5.5
+:/>sudo apt-get install mysql-client</code></pre>
 
 *MySQL Configuration*
 
-<pre><code>:/>nano /etc/mysql/mysql.conf.d/mysqld.cnf</code></pre>
-
-<pre><code>[mysqld]
+<pre><code>:/>sudo nano /etc/mysql/mysql.conf.d/mysqld.cnf
+[mysqld]
 sql_mode = ''
+
+:/>sudo nano /etc/mysql/conf.d/mysql.cnf
+[mysql]
+protocol=tcp
 </code></pre>
-
-*MySQL Create Default Tenants DB*
-
-<pre><code>mysql:/>create database mifostenant_default;
-mysql:/>create database mifosplatform_tenants;</code></pre>
 
 *Apache Tomcat Configuration*
 
 <pre><code>:/>wget http://www-us.apache.org/dist/tomcat/tomcat-9/v9.0.7/bin/apache-tomcat-9.0.7.tar.gz
 :/>tar -zxvf apache-tomcat-9.0.7.tar.gz
-:/>cd apache-tomcat-9.0.7
-:/>nano conf/server.xml</code></pre>
-
-<pre><code><GlobalNamingResources>
+:/>mv apache-tomcat-9.0.7 /opt/tomcat-9.0.7
+:/>cd /opt/tomcat-9.0.7
+:/>nano conf/server.xml
+<GlobalNamingResources>
      <Resource type="javax.sql.DataSource"
                name="jdbc/mifosplatform-tenants"
                factory="org.apache.tomcat.jdbc.pool.DataSourceFactory"
@@ -49,85 +54,54 @@ mysql:/>create database mifosplatform_tenants;</code></pre>
                minEvictableIdleTimeMillis="60000"
                logAbandoned="true"
                suspectTimeout="60" />
-</GlobalNamingResources></code></pre>
-
-<pre><code>:/>wget -O lib/drizzle-jdbc-1.4.jar http://central.maven.org/maven2/org/drizzle/jdbc/drizzle-jdbc/1.4/drizzle-jdbc-1.4.jar</code></pre>
+</GlobalNamingResources>
+:/>wget -O lib/drizzle-jdbc-1.4.jar http://central.maven.org/maven2/org/drizzle/jdbc/drizzle-jdbc/1.4/drizzle-jdbc-1.4.jar</code></pre>
 
 *Compile Apache Fineract*
 
 <pre><code>:/>git clone https://github.com/apache/fineract.git
 :/>cd fineract</code></pre>
 
-*Disable Https (Remove requires-channel="https")*
-
-<pre><code>:/>nano fineract-provider/src/main/resources/META-INF/spring/securityContext.xml</code></pre>
-
 *Update Tenants (default)*
 
-<pre><code>:/>nano fineract-provider/src/main/resources/sql/migrations/list_db/V1__mifos-platform-shared-tenants.sql</code></pre>
+<pre><code>:/>nano fineract-provider/src/main/resources/sql/migrations/list_db/V1__mifos-platform-shared-tenants.sql
+-- Add to the last line
+update tenants set schema_name = 'mifostenant_default', schema_server = 'localhost', schema_username = 'root', schema_password = 'mysql' where identifier = 'default';</code></pre>
 
-*Add to the last line*
+*MySQL Create Default Tenants DB*
 
-<pre><code>update tenants set schema_name = 'mifostenant_default', schema_server = 'localhost', schema_username = 'root', schema_password = 'password' where identifier = 'default';</code></pre>
+<pre><code>:/>mysql -u root -pmysql
+mysql>create database mifostenant_default;
+mysql>create database mifosplatform_tenants;</code></pre>
 
-*MySQL User*
+*Gradle Build*
 
-<pre><code>:/>nano fineract-provider/build.gradle</code></pre>
-
-<pre><code>project.ext.mysqlUser='root'
-project.ext.mysqlPassword='password'</code></pre>
-
-<pre><code>mifostenant-default to mifostenant_default</code></pre>
+<pre><code>:/>nano fineract-provider/build.gradle
+# Replace
+mifostenant-default to mifostenant_default</code></pre>
 
 *ActiveMQ Connection*
 
 <pre><code>:/>nano fineract-provider/src/main/java/org/apache/fineract/notification/config/MessagingConfiguration.java</code></pre>
 
-change localhost to your IP*
-
 *Packaging war file*
 
 <pre><code>:/>./gradlew war
-:/>cp ~/fineract/build/libs/fineract-provider.war apache-tomcat-9.0.7/webapps</code></pre>
-
-*Start Tomcat*
-
-<pre><code>apache-tomcat-9.0.7/bin/catalina.sh run</code></pre>
+:/>cp build/libs/fineract-provider.war /opt/tomcat-9.0.7/webapps</code></pre>
 
 *Compile Community App*
 
 <pre><code>:/>sudo apt-get install nodejs npm
 :/>git clone https://github.com/openMF/community-app.git
 :/>cd community-app
-</code></pre>
+:/>gradle war
+:/>cp build/libs/community-app.war /opt/tomcat-9.0.7/webapps</code></pre>
 
-<pre><code># change https to http
-:/>nano app/scripts/initialTasks.js</code></pre>
+*Start Tomcat*
 
-<pre><code># change localhost to 0.0.0.0
-:/>nano Gruntfile.js</code></pre>
-
-<pre><code># remove /fineract-provider
-:/>nano app/scripts/modules/configurations.js
-:/>nano app/scripts/services/AuthenticationService.js
-:/>nano app/scripts/services/ResourceFactoryProvider.js</code></pre>
-
-<pre><code>:/>nano index.html</code></pre>
-
-<pre><code><html>
-
-<head>
-<meta http-equiv="refresh" content="0; url=http://localhost/app/?baseApiUrl=http://localhost&tenantIdentifier=default" />
-</head>
-</html>
-</code></pre>
-
-<pre><code>:/>sudo npm install -g bower
-:/>sudo npm install -g grunt-cli
-:/>bower install
-:/>npm install
-:/>grunt serve</code></pre>
+<pre><code>:/>cd /opt/tomcat-9.0.7
+:/>bin/catalina.sh run</code></pre>
 
 Should Be Good GO
 
-http://community-app:9002?baseApiUrl=http://fineract:8080&tenantIdentifier=default
+https://localhost:8443/community-app/app/?baseApiUrl=https://localhost:8443&tenantIdentifier=default
