@@ -66,7 +66,7 @@ protocol=tcp
 
 <pre><code>:/>nano fineract-provider/src/main/resources/sql/migrations/list_db/V1__mifos-platform-shared-tenants.sql
 -- Add to the last line
-update tenants set schema_server = 'localhost', schema_username = 'root', schema_password = 'password' where identifier = 'default';</code></pre>
+update tenant_server_connections set schema_server = 'localhost', schema_username = 'root', schema_password = 'password' where identifier = 'default';</code></pre>
 
 *MySQL Create Default Tenants DB*
 
