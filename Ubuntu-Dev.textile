@@ -13,7 +13,7 @@ Apache Fineract Installation for Development
 *Docker MySQL*
 
 <pre><code>:/>mkdir -p /opt/docker/mysql
-:/>docker run --name mysql -v /opt/docker/mysql:/var/lib/mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=mysql -d mysql:5.5
+:/>docker run --name mysql -v /opt/docker/mysql:/var/lib/mysql -p 3306:3306 -e MYSQL_ROOT_PASSWORD=password -d mysql:5.5
 :/>sudo apt-get install mysql-client</code></pre>
 
 *MySQL Configuration*
@@ -39,7 +39,7 @@ protocol=tcp
                name="jdbc/mifosplatform-tenants"
                factory="org.apache.tomcat.jdbc.pool.DataSourceFactory"
                driverClassName="org.drizzle.jdbc.DrizzleDriver"
-               url="jdbc:mysql:thin://localhost:3306/mifosplatform_tenants"
+               url="jdbc:mysql:thin://localhost:3306/mifosplatform-tenants"
                username="root"
                password="password"
                initialSize="3"
@@ -66,13 +66,13 @@ protocol=tcp
 
 <pre><code>:/>nano fineract-provider/src/main/resources/sql/migrations/list_db/V1__mifos-platform-shared-tenants.sql
 -- Add to the last line
-update tenants set schema_name = 'mifostenant_default', schema_server = 'localhost', schema_username = 'root', schema_password = 'mysql' where identifier = 'default';</code></pre>
+update tenants set schema_server = 'localhost', schema_username = 'root', schema_password = 'password' where identifier = 'default';</code></pre>
 
 *MySQL Create Default Tenants DB*
 
 <pre><code>:/>mysql -u root -pmysql
-mysql>create database mifostenant_default;
-mysql>create database mifosplatform_tenants;</code></pre>
+mysql>create database `mifostenant-default`;
+mysql>create database `mifosplatform-tenants`;</code></pre>
 
 *Gradle Build*
 
