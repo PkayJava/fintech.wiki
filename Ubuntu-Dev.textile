@@ -55,7 +55,7 @@ protocol=tcp
                logAbandoned="true"
                suspectTimeout="60" />
 </GlobalNamingResources>
-:/>wget -O lib/drizzle-jdbc-1.4.jar http://central.maven.org/maven2/org/drizzle/jdbc/drizzle-jdbc/1.4/drizzle-jdbc-1.4.jar</code></pre>
+:/>wget -O lib/drizzle-jdbc-1.4.jar https://repo1.maven.org/maven2/org/drizzle/jdbc/drizzle-jdbc/1.4/drizzle-jdbc-1.4.jar</code></pre>
 
 *Compile Apache Fineract*
 
